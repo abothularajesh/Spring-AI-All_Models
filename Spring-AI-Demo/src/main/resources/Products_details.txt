@@ -1,0 +1,47 @@
+Title: "Bluetooth Wireless Earbuds"
+Description: Noise-canceling earbuds with up to 30 hours battery life and fast charging support. Sweat and water-resistant.
+Price: $49.99
+Category: Electronics
+Features: Touch controls, Charging case, Bluetooth 5.3, Built-in microphone
+
+Title: "Ceramic Non-Stick Frying Pan (10-Inch)"
+Description: Durable non-stick coating with even heat distribution. PFOA-free and oven safe up to 450°F.
+Price: $27.95
+Category: Home & Kitchen
+Features: Easy to clean, Stay-cool handle, Scratch-resistant, Lightweight
+
+Title: "Portable Laptop Stand"
+Description: Adjustable aluminum stand suitable for all laptop sizes. Promotes better posture.
+Price: $23.49
+Category: Office Supplies
+Features: Foldable design, Heat dissipation, Non-slip base, Lightweight
+
+Titfle: "Smart LED Light Bulb (4-Pack)"
+Description: Wi-Fi-enabled bulbs compatible with Alexa and Google Assistant. Multi-color and dimmable.
+Price: $34.99
+Category: Smart Home
+Features: Voice control, App scheduling, 16M colors, Energy-efficient
+
+Title: "Men’s Running Shoes"
+Description: Breathable mesh material with cushioned sole for high-impact activities.
+Price: $39.95
+Category: Footwear
+Features: Lightweight, Non-slip grip, Arch support, Multiple colors
+
+Title: "Electric Beard Trimmer"
+Description: Cordless trimmer with adjustable length settings and USB charging.
+Price: $25.00
+Category: Personal Care
+Features: Washable blades, Fast charge, Travel lock, LED display
+
+Title: "Men’s Analog Watch"
+Description: Classic design with leather strap and waterproof casing.
+Price: $35.00
+Category: Fashion
+Features: Quartz movement, Scratch-resistant glass, Date display, 30M water resistance
+
+Title: "Fabric Steamer for Clothes"
+Description: Quickly removes wrinkles from garments using continuous steam.
+Price: $31.99
+Category: Home Appliances
+Features: 25-second heat-up, Lightweight design, Auto shut-off, 180ml tank
